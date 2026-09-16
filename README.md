@@ -10,8 +10,8 @@ Edmond Sanou, Christophe Ambroise and Geneviève Robin (June 2023). Inference of
 ### Badges
 
 [![build and
-publish](https://github.com/computorg/published-202306-sanou-multiscale_glasso/actions/workflows/build.yml/badge.svg)](https://github.com/computorg/published-202306-sanou-multiscale_glasso/actions/workflows/build.yml)
-[![reviews](https://img.shields.io/badge/review-report-blue)](https://github.com/computorg/published-202306-sanou-multiscale_glasso/issues?q=is%3Aopen+is%3Aissue+label%3Areview)
+publish](https://github.com/computorg/published-202306-sanou-multiscale-glasso/actions/workflows/build.yml/badge.svg)](https://github.com/computorg/published-202306-sanou-multiscale-glasso/actions/workflows/build.yml)
+[![reviews](https://img.shields.io/badge/review-report-blue)](https://github.com/computorg/published-202306-sanou-multiscale-glasso/issues?q=is%3Aopen+is%3Aissue+label%3Areview)
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/computorg/published-202306-sanou-multiscale_glasso)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/computorg/published-202306-sanou-multiscale_glasso)
 [![DOI:10.57750/1f4p-7955](https://img.shields.io/badge/DOI-10.57750%2F1f4p--7955-034E79.svg)](https://doi.org/10.57750/1f4p-7955)
 [![Creative Commons

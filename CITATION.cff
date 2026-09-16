@@ -16,7 +16,7 @@ authors:
   given-names: Geneviève
   affiliation: Université Paris-Saclay, CNRS, Univ Evry, Laboratoire de Mathématiques
     et Modélisation d'Evry
-url: https://computo-journal.org/published-202306-sanou-multiscale_glasso/
+url: https://computo-journal.org/published-202306-sanou-multiscale-glasso/
 preferred-citation:
   type: article
   title: Inference of Multiscale Gaussian Graphical Models
@@ -37,7 +37,7 @@ preferred-citation:
       et Modélisation d'Evry
   journal: Computo
   issn: 2824-7795
-  url: https://computo-journal.org/published-202306-sanou-multiscale_glasso/
+  url: https://computo-journal.org/published-202306-sanou-multiscale-glasso/
   publisher:
     name: French Statistical Society
   doi: 10.57750/1f4p-7955
